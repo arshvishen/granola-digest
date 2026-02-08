@@ -1,0 +1,17 @@
+{
+  "name": "meeting-digest",
+  "version": "1.0.0",
+  "description": "Daily meeting digest via Granola MCP",
+  "type": "module",
+  "scripts": {
+    "digest": "node digest.mjs",
+    "auth": "node digest.mjs --auth"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "open": "^11.0.0"
+  }
+}
